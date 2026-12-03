@@ -1,0 +1,119 @@
+// ======================================| Variables |========================================
+// ========================================/ Color 
+
+@use "sass:color";
+// primary => 60%
+$color-primary: #14213d;
+$color-primary-lightest: color.adjust($color-primary , $lightness: 20%);
+$color-primary-light: color.adjust($color-primary , $lightness: 10%);
+$color-primary-dark: color.adjust($color-primary , $lightness: -10%);
+$color-primary-darkest: color.adjust($color-primary , $lightness: -20%);
+
+// secondary => 30%
+$color-secondary: #e8dcc4;
+$color-secondary-lightest: color.adjust($color-secondary , $lightness: 20%);
+$color-secondary-light: color.adjust($color-secondary , $lightness: 10%);
+$color-secondary-dark: color.adjust($color-secondary , $lightness: -10%);
+$color-secondary-darkest: color.adjust($color-secondary , $lightness: -20%);
+
+// accent => 10%
+$color-accent: #ff6b5b;
+$color-accent-lightest: color.adjust($color-accent , $lightness: 20%);
+$color-accent-light: color.adjust($color-accent , $lightness: 10%);
+$color-accent-dark: color.adjust($color-accent , $lightness: -10%);
+$color-accent-darkest: color.adjust($color-accent , $lightness: -20%);
+
+// ========================================/ General Color
+
+$color-blue-lightest: #5353fe;
+$color-blue-light: #2c2cff;
+$color-blue: #0000ff;
+$color-blue-dark: #0101b4;
+$color-blue-darkest: #000070;
+
+$color-black-lightest: #505050;
+$color-black-light: #3e3e3e;
+$color-black: #1f1f1f;
+$color-black-dark: #171717;
+$color-black-darkest: #000000;
+
+$color-orange-lightest: #ffc760;
+$color-orange-light: #fdb632;
+$color-orange: #ffa500;
+$color-orange-dark: #c17e01;
+$color-orange-darkest: #7d5201;
+
+$color-green-lightest: #02e102;
+$color-green-light: #00b400;
+$color-green: #008000;
+$color-green-dark: #004400;
+$color-green-darkest: #002b00;
+
+$color-red-lightest: #ff6767;
+$color-red-light: #ff3737;
+$color-red: #ff0000;
+$color-red-dark: #bf0101;
+$color-red-darkest: #880000;
+
+$color-purple-lightest: #ff00ff;
+$color-purple-light: #bb00bb;
+$color-purple: #800080;
+$color-purple-dark: #600060;
+$color-purple-darkest: #3d003d;
+
+$color-aqua-lightest:#60ffff;
+$color-aqua-light:#30ffff;
+$color-aqua:#00ffff;
+$color-aqua-dark:#00bebe;
+$color-aqua-darkest:#008383;
+
+// ========================================/ Glassmorphism Colors
+
+$color-border: rgb(255, 255, 255 , 0.25);
+$color-border-light: rgb(255, 255, 255 , .10);
+$color-border-medium: rgb(255, 255, 255 , .20);
+$color-border-strong: rgb(255, 255, 255 , .35);
+$color-border-hightlight: rgb(255, 255, 255 ,.50);
+
+$color-glass-100:#f0f8ff;
+$color-glass-200:#dceeff;
+$color-glass-300:#b9dcfa;
+$color-glass-400:#8abde8;
+$color-glass-500:#5b9bd5;
+$color-glass-600:#3679b5;
+$color-glass-700:#205783;
+$color-glass-800:#123a5c;
+
+// ========================================/ Border Raduse
+$radius-xs: 6px;
+$radius-sm: 12px;
+$radius-md: 18px;
+$radius-lg: 24px;
+$radius-xl: 30px;
+$radius-2xl: 36px;
+$radius-3xl: 42px;
+$radius-circle: 50%;
+// ========================================/ Font Size
+$font-xs: 11px;
+$font-sm: 12px;
+$font-md: 14px;
+$font-lg: 16px;
+$font-xl: 18px;
+$font-2xl: 22px;
+$font-3xl: 28px;
+
+$h1-lg: 45px;
+$h1-md: 37.5px;
+$h1-sm: 30px;
+
+$h2-lg: 40px;
+$h2-md: 32.5px;
+$h2-sm: 25px;
+
+$h3-lg: 32px;
+$h3-md: 26px;
+$h3-sm: 20px;
+
+$h4-lg: 18px;
+$h4-md: 15px;
+$h4-sm: 12px;
