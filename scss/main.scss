@@ -1,7 +1,15 @@
 // ========================================| Partial |
 @use "variables" as *;
-@import "variables";
-@import "base";
-@import "layout";
+@use "base" as *;
+@use "layout" as *;
+
+// Obsolete; should no longer be used.
+// @import "variables";
+// @import "base";
+// @import "layout";
 
 // ============================================/ extends
+
+
+// ============================================/ index-page
+

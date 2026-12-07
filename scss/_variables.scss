@@ -3,7 +3,7 @@
 
 @use "sass:color";
 // primary => 60%
-$color-primary: #14213d;
+$color-primary: #1f2c57;
 $color-primary-lightest: color.adjust($color-primary , $lightness: 20%);
 $color-primary-light: color.adjust($color-primary , $lightness: 10%);
 $color-primary-dark: color.adjust($color-primary , $lightness: -10%);
