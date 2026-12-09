@@ -244,6 +244,45 @@ header .middle .setting .tugle-button:hover i {
   animation: Rotation 2s infinite linear;
 }
 
+footer .middle {
+  display: grid;
+  grid-template-columns: 50px 150px 1fr 100px;
+  grid-template-rows: 50px;
+}
+footer .middle img {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #e8dcc4;
+  border-radius: 50%;
+}
+footer .middle .brand {
+  align-self: center;
+  color: #e8dcc4;
+}
+footer .middle .copy-right {
+  align-self: center;
+  color: rgb(96.5901482544%, 94.8110951698%, 91.2529890005%);
+  font-size: 14px;
+}
+footer .middle .mail {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid rgba(185, 220, 250, 0.0745098039);
+  box-shadow: 0 0 10px rgba(157, 205, 246, 0.2078431373) inset;
+  position: relative;
+  justify-self: right;
+}
+footer .middle .mail a {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+footer .middle .mail a i {
+  font-size: 28px;
+}
+
 @keyframes Rotation {
   0% {
     transform: translate(-50%, -50%) rotate(0deg);

@@ -94,7 +94,47 @@ header{
     }
     }
 }
+footer{
+    .middle{
+        display: grid;
+        grid-template-columns: 50px 150px 1fr 100px;
+        grid-template-rows: 50px;
+        img{
+            width: 40px;
+            height: 40px;
+            border: 1px solid $color-secondary;
+            border-radius: $radius-circle;
+        }
+        .brand{
+            align-self: center;
+            color: $color-secondary;
+        }
+        .copy-right{
+            align-self: center;
+            color: $color-secondary-light;
+            font-size: $font-md;
+        }
+        .mail{
+            width: 45px;
+            height: 45px;
+            border-radius: $radius-circle;
+            border: 1px solid $color-glass-main;
+            box-shadow: 0 0 10px $color-glass-inset inset;
+            position: relative;
+            justify-self: right;
+            a{
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%,-50%);
+                i{
+                    font-size: $font-3xl;
+                }
+            }
+        }
+    }
 
+}
 
 
 
