@@ -142,14 +142,14 @@ img{
     animation: cloud 7s infinite linear;
 }
 // .special-background{
-//     display: none;
+    // display: none;
 // }
 @keyframes boble{
     0%,100%{
-        filter: blur(60px);
+        filter: blur(64px);
     }
     50%{
-        filter: blur(50px);
+        filter: blur(46px);
     }
 }
 @keyframes cloud{

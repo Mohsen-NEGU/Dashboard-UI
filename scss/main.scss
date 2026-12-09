@@ -21,7 +21,7 @@
     .middle{
         display: grid;
         grid-template-columns: 1fr 1fr;
-        grid-template-rows: 415px 50px;
+        grid-template-rows: 415px 120px;
         .workplace-force{
             padding: 10px;
             grid-column: 1/2;
@@ -214,6 +214,7 @@
                         width: 35px;
                         height: 35px;
                         border-radius: $radius-circle;
+                        border: 1px solid $color-glass-inset;
                     }
                     .name{
                         font-size: $font-md;
@@ -282,6 +283,142 @@
                         padding-right: 15px;
                         font-size: $font-3xl;
                     }
+                }
+            }
+        }
+    }
+}
+.organiz{
+    // padding: 0 5px;
+    .middle{
+        display: grid;
+        grid-template-columns: 500px 1fr;
+        grid-template-rows: 170px 130px;
+        .something{
+            padding: 10px;
+            grid-column: 1/2;
+            user-select: none;
+            .caption{
+                font-size: $h2-md;
+                line-height: 30px;
+                color: $color-secondary-lightest;
+                span{
+                    display: block;
+                    strong{
+                        color: $color-accent-dark;
+                    }
+                }
+            }
+            p{
+                padding-block: 15px;
+                max-width: 350px;
+                min-width: 170px;
+                color: $color-glass-300;
+            }
+        }
+        .imotion{
+            grid-column: 2/3;
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            li{
+                padding: 20px;
+                margin: 0 10px;
+                background: $color-glass-main;
+                border-radius: $radius-xl;
+                border: 1px solid $color-border-medium;
+                box-shadow:  0 0 20px $color-glass-inset inset;
+                position: relative;
+                i{
+                    color: $color-accent;
+                    font-size: $font-3xl;
+                }
+                p{
+                    color: $color-glass-300;
+                    font-size: $font-sm;
+                }
+                button{
+                    width: 35px;
+                    height: 35px;
+                    font-size: $font-2xl;
+                    color: $color-secondary-lightest;
+                    background: $color-glass-main;
+                    border: 1px solid $color-glass-main;
+                    outline: none;
+                    border-radius: $radius-circle;
+                    position: absolute;
+                    top: 100%;
+                    left: 100%;
+                    transform: translate(-150%,-150%);
+                }
+            }
+            &-persent{
+                font-size: $font-md;
+                color: $color-glass-100;
+                padding-block: 10px; 
+            }
+        }
+        .ready{
+            margin-block: 25px;
+            padding: 5px 30px;
+            grid-column: 1/3;
+            display: grid;
+            grid-template-columns: 70px 1fr 190px;
+            grid-template-rows: 70px;
+            background: $color-glass-main;
+            border-radius: $radius-xl;
+            align-items: center;
+            box-shadow: 0 0 20px $color-glass-inset inset;
+            &-glass{
+                width: 50px;
+                height: 50px;
+                background: $color-glass-main;
+                position: relative;
+                border-radius: $radius-circle;
+                border: 1px solid $color-glass-main;
+                box-shadow: 0 0 7px $color-glass-inset inset;
+                i{
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%,-50%) rotate(40deg);
+                    color: $color-accent;
+                    font-size: $font-3xl;
+                    text-shadow: 0 0 2px $color-accent-dark;
+                }
+            }
+            &-to{
+                .ask{
+                    color: $color-secondary-lightest;
+                    font-size: $font-lg;
+                }
+                .pargraph{
+                    padding-top: 5px;
+                    color: $color-glass-300;
+                    font-size: $font-sm;
+                }
+            }
+            &-btn{
+                padding: 12px 12px;
+                color: $color-accent-lightest;
+                font-size: $font-md;
+                border-radius: $radius-3xl;
+                border: 1px solid $color-accent-dark;
+                outline: none;
+                background: $color-accent;
+                box-shadow: 0 0 80px $color-glass-800 inset;
+                // filter: drop-shadow(0 0 10px $color-accent);
+                transition: 0.35s ease;
+                position: relative;
+                &:hover{
+                    transform: translateY(-2px);
+                    filter: drop-shadow(0 7px 7px $color-accent);
+                }
+                i{
+                    transform: translate(-150%,-150%) rotate(30deg);
+                    font-size: $font-2xl;
+                    position: absolute;
+                    top: 100%;
+                    left: 100%;
                 }
             }
         }

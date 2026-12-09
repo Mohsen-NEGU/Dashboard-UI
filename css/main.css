@@ -146,10 +146,10 @@ img {
 
 @keyframes boble {
   0%, 100% {
-    filter: blur(60px);
+    filter: blur(64px);
   }
   50% {
-    filter: blur(50px);
+    filter: blur(46px);
   }
 }
 @keyframes cloud {
@@ -262,7 +262,7 @@ header .middle .setting .tugle-button:hover i {
 .workplace .middle {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  grid-template-rows: 415px 50px;
+  grid-template-rows: 415px 120px;
 }
 .workplace .middle .workplace-force {
   padding: 10px;
@@ -459,6 +459,7 @@ header .middle .setting .tugle-button:hover i {
   width: 35px;
   height: 35px;
   border-radius: 50%;
+  border: 1px solid rgba(157, 205, 246, 0.2078431373);
 }
 .workplace .middle .workplace-overview .show-item .name {
   font-size: 14px;
@@ -526,6 +527,137 @@ header .middle .setting .tugle-button:hover i {
 .workplace .middle .workplace-info .info-item i {
   padding-right: 15px;
   font-size: 28px;
+}
+
+.organiz .middle {
+  display: grid;
+  grid-template-columns: 500px 1fr;
+  grid-template-rows: 170px 130px;
+}
+.organiz .middle .something {
+  padding: 10px;
+  grid-column: 1/2;
+  user-select: none;
+}
+.organiz .middle .something .caption {
+  font-size: 30px;
+  line-height: 30px;
+  color: hsl(40, 43.9024390244%, 103.9215686275%);
+}
+.organiz .middle .something .caption span {
+  display: block;
+}
+.organiz .middle .something .caption span strong {
+  color: rgb(100%, 23.9120038259%, 15.6862745098%);
+}
+.organiz .middle .something p {
+  padding-block: 15px;
+  max-width: 350px;
+  min-width: 170px;
+  color: #b9dcfa;
+}
+.organiz .middle .imotion {
+  grid-column: 2/3;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.organiz .middle .imotion li {
+  padding: 20px;
+  margin: 0 10px;
+  background: rgba(185, 220, 250, 0.0745098039);
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 20px rgba(157, 205, 246, 0.2078431373) inset;
+  position: relative;
+}
+.organiz .middle .imotion li i {
+  color: #ff6b5b;
+  font-size: 28px;
+}
+.organiz .middle .imotion li p {
+  color: #b9dcfa;
+  font-size: 12px;
+}
+.organiz .middle .imotion li button {
+  width: 35px;
+  height: 35px;
+  font-size: 22px;
+  color: hsl(40, 43.9024390244%, 103.9215686275%);
+  background: rgba(185, 220, 250, 0.0745098039);
+  border: 1px solid rgba(185, 220, 250, 0.0745098039);
+  outline: none;
+  border-radius: 50%;
+  position: absolute;
+  top: 100%;
+  left: 100%;
+  transform: translate(-150%, -150%);
+}
+.organiz .middle .imotion-persent {
+  font-size: 14px;
+  color: #f0f8ff;
+  padding-block: 10px;
+}
+.organiz .middle .ready {
+  margin-block: 25px;
+  padding: 5px 30px;
+  grid-column: 1/3;
+  display: grid;
+  grid-template-columns: 70px 1fr 190px;
+  grid-template-rows: 70px;
+  background: rgba(185, 220, 250, 0.0745098039);
+  border-radius: 30px;
+  align-items: center;
+  box-shadow: 0 0 20px rgba(157, 205, 246, 0.2078431373) inset;
+}
+.organiz .middle .ready-glass {
+  width: 50px;
+  height: 50px;
+  background: rgba(185, 220, 250, 0.0745098039);
+  position: relative;
+  border-radius: 50%;
+  border: 1px solid rgba(185, 220, 250, 0.0745098039);
+  box-shadow: 0 0 7px rgba(157, 205, 246, 0.2078431373) inset;
+}
+.organiz .middle .ready-glass i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(40deg);
+  color: #ff6b5b;
+  font-size: 28px;
+  text-shadow: 0 0 2px rgb(100%, 23.9120038259%, 15.6862745098%);
+}
+.organiz .middle .ready-to .ask {
+  color: hsl(40, 43.9024390244%, 103.9215686275%);
+  font-size: 16px;
+}
+.organiz .middle .ready-to .pargraph {
+  padding-top: 5px;
+  color: #b9dcfa;
+  font-size: 12px;
+}
+.organiz .middle .ready-btn {
+  padding: 12px 12px;
+  color: rgb(100%, 78.0583452893%, 75.6862745098%);
+  font-size: 14px;
+  border-radius: 42px;
+  border: 1px solid rgb(100%, 23.9120038259%, 15.6862745098%);
+  outline: none;
+  background: #ff6b5b;
+  box-shadow: 0 0 80px #123a5c inset;
+  transition: 0.35s ease;
+  position: relative;
+}
+.organiz .middle .ready-btn:hover {
+  transform: translateY(-2px);
+  filter: drop-shadow(0 7px 7px #ff6b5b);
+}
+.organiz .middle .ready-btn i {
+  transform: translate(-150%, -150%) rotate(30deg);
+  font-size: 22px;
+  position: absolute;
+  top: 100%;
+  left: 100%;
 }
 
 /*# sourceMappingURL=main.css.map */
