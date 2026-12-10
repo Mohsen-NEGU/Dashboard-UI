@@ -424,3 +424,129 @@
         }
     }
 }
+
+
+// ========================================| Main Responsive |========================================
+
+@media screen and (max-width: 1200px) {
+    .workplace {
+        .middle {
+            grid-template-columns: 1fr;
+            grid-template-rows: auto;
+
+            .workplace-force {
+                grid-column: 1 / -1;
+                max-width: 100%;
+                
+                .headline {
+                    width: 100%;
+                }
+            }
+
+            .workplace-overview {
+                grid-column: 1 / -1;
+                
+                .roster {
+                    grid-template-columns: repeat(2, 1fr);
+                    gap: 10px;
+                    li {
+                        margin: 0;
+                    }
+                }
+            }
+
+            .workplace-info {
+                grid-column: 1 / -1;
+                grid-row: auto;
+                
+                .info {
+                    flex-direction: column;
+                    gap: 15px;
+                    padding: 15px;
+
+                    &-item {
+                        &::after {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .organiz {
+        .middle {
+            grid-template-columns: 1fr;
+            grid-template-rows: auto;
+
+            .something {
+                grid-column: 1 / -1;
+                p {
+                    max-width: 100%;
+                }
+            }
+
+            .imotion {
+                grid-column: 1 / -1;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+                li {
+                    margin: 0;
+                }
+            }
+
+            .ready {
+                grid-column: 1 / -1;
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+                gap: 20px;
+                text-align: center;
+                padding: 20px;
+
+                &-glass {
+                    margin: 0 auto;
+                }
+
+                &-btn {
+                    width: 100%;
+                    i {
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .workplace {
+        .middle {
+            .workplace-force {
+                .caption {
+                    font-size: $h1-sm;
+                    line-height: 40px;
+                }
+            }
+            .workplace-overview {
+                .show {
+                    &-item {
+                        grid-template-columns: 40px 110px 1fr 70px;
+                        padding: 5px 10px;
+                        .job {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .organiz {
+        .middle {
+            .imotion {
+                grid-template-columns: 1fr; 
+            }
+        }
+    }
+}
+

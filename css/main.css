@@ -291,6 +291,80 @@ footer .middle .mail a i {
     transform: translate(-50%, -50%) rotate(360deg);
   }
 }
+@media screen and (max-width: 1200px) {
+  header .middle {
+    grid-template-columns: 100px 1fr auto;
+    gap: 20px;
+  }
+  header .middle .menu {
+    grid-column: 2/3;
+  }
+  header .middle .menu-list {
+    gap: 25px;
+  }
+  header .middle .setting {
+    grid-column: 3/4;
+  }
+}
+@media screen and (max-width: 992px) {
+  header .middle {
+    grid-template-columns: auto 1fr auto;
+  }
+  header .middle .menu {
+    display: none;
+  }
+  header .middle .logo-website .title {
+    display: none;
+  }
+  footer .middle {
+    grid-template-columns: 50px 1fr auto;
+    grid-template-rows: auto auto;
+    gap: 15px;
+    text-align: center;
+    justify-items: center;
+  }
+  footer .middle .brand {
+    grid-column: 2/3;
+    justify-self: start;
+  }
+  footer .middle .copy-right {
+    grid-column: 1/-1;
+    grid-row: 2/3;
+    font-size: 12px;
+  }
+  footer .middle .mail {
+    grid-column: 3/4;
+    grid-row: 1/2;
+    justify-self: end;
+  }
+}
+@media screen and (max-width: 576px) {
+  header {
+    padding: 8px 5px;
+  }
+  header .middle .setting {
+    gap: 10px;
+  }
+  header .middle .setting .button-tuggle, header .middle .setting .tugle-button {
+    width: 38px;
+    height: 38px;
+  }
+  header .middle .setting .button-tuggle i, header .middle .setting .tugle-button i {
+    font-size: 16px;
+  }
+  footer .middle {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, auto);
+    justify-items: center;
+    gap: 10px;
+  }
+  footer .middle .brand {
+    justify-self: center;
+  }
+  footer .middle .mail {
+    justify-self: center;
+  }
+}
 .workplace {
   padding-top: 20px;
 }
@@ -697,6 +771,93 @@ footer .middle .mail a i {
   position: absolute;
   top: 100%;
   left: 100%;
+}
+
+@media screen and (max-width: 1200px) {
+  .workplace .middle {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  .workplace .middle .workplace-force {
+    grid-column: 1/-1;
+    max-width: 100%;
+  }
+  .workplace .middle .workplace-force .headline {
+    width: 100%;
+  }
+  .workplace .middle .workplace-overview {
+    grid-column: 1/-1;
+  }
+  .workplace .middle .workplace-overview .roster {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .workplace .middle .workplace-overview .roster li {
+    margin: 0;
+  }
+  .workplace .middle .workplace-info {
+    grid-column: 1/-1;
+    grid-row: auto;
+  }
+  .workplace .middle .workplace-info .info {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+  .workplace .middle .workplace-info .info-item::after {
+    display: none;
+  }
+  .organiz .middle {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  .organiz .middle .something {
+    grid-column: 1/-1;
+  }
+  .organiz .middle .something p {
+    max-width: 100%;
+  }
+  .organiz .middle .imotion {
+    grid-column: 1/-1;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .organiz .middle .imotion li {
+    margin: 0;
+  }
+  .organiz .middle .ready {
+    grid-column: 1/-1;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+  }
+  .organiz .middle .ready-glass {
+    margin: 0 auto;
+  }
+  .organiz .middle .ready-btn {
+    width: 100%;
+  }
+  .organiz .middle .ready-btn i {
+    display: none;
+  }
+}
+@media screen and (max-width: 768px) {
+  .workplace .middle .workplace-force .caption {
+    font-size: 30px;
+    line-height: 40px;
+  }
+  .workplace .middle .workplace-overview .show-item {
+    grid-template-columns: 40px 110px 1fr 70px;
+    padding: 5px 10px;
+  }
+  .workplace .middle .workplace-overview .show-item .job {
+    display: none;
+  }
+  .organiz .middle .imotion {
+    grid-template-columns: 1fr;
+  }
 }
 
 /*# sourceMappingURL=main.css.map */
