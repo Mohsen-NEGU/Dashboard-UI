@@ -79,7 +79,7 @@ header{
             z-index: 1;
             & > a {
                 display: block;
-                padding: 10px 12px;
+                padding: 12px 12px;
                 white-space: nowrap;
                 color: $color-glass-200;
                 transition: color 250ms ease;
@@ -131,6 +131,7 @@ header{
     }
 }
 footer{
+    padding: 10px;
     .middle{
         display: grid;
         grid-template-columns: 50px 150px 1fr 100px;

@@ -231,7 +231,7 @@ header .middle .menu-item {
 }
 header .middle .menu-item > a {
   display: block;
-  padding: 10px 12px;
+  padding: 12px 12px;
   white-space: nowrap;
   color: #dceeff;
   transition: color 250ms ease;
@@ -273,6 +273,9 @@ header .middle .setting .tugle-button:hover i {
   animation: Rotation 2s infinite linear;
 }
 
+footer {
+  padding: 10px;
+}
 footer .middle {
   display: grid;
   grid-template-columns: 50px 150px 1fr 100px;
@@ -476,6 +479,11 @@ footer .middle .mail a i {
   outline: none;
   transition: 0.35s ease;
 }
+.workplace .middle .workplace-force .target-btn a {
+  padding: 10px;
+  color: rgb(100%, 23.9120038259%, 15.6862745098%);
+  transition: 0.5s ease;
+}
 .workplace .middle .workplace-force .target-btn i {
   opacity: 0;
   color: rgb(100%, 23.9120038259%, 15.6862745098%);
@@ -483,11 +491,11 @@ footer .middle .mail a i {
 }
 .workplace .middle .workplace-force .target-btn::before {
   content: " ";
-  width: 210px;
+  width: 230px;
   height: 45px;
   position: absolute;
   top: 0px;
-  left: -215px;
+  left: -230px;
   background: #ff6b5b;
   border-radius: 42px;
   transition: 0.7s ease;
@@ -505,6 +513,9 @@ footer .middle .mail a i {
 .workplace .middle .workplace-force .target-btn:hover i {
   color: hsl(40, 43.9024390244%, 103.9215686275%);
   opacity: 1;
+}
+.workplace .middle .workplace-force .target-btn:hover a {
+  color: hsl(40, 43.9024390244%, 103.9215686275%);
 }
 .workplace .middle .workplace-overview {
   padding: 10px;
@@ -805,6 +816,30 @@ footer .middle .mail a i {
   position: absolute;
   top: 100%;
   left: 100%;
+}
+
+.start {
+  padding-top: 20px;
+}
+.start .middle .sub-title {
+  padding-block: 5px;
+  color: rgb(22.6653373214%, 32.1701561981%, 63.6091724826%);
+  font-size: 16px;
+}
+.start .middle .sub-title i {
+  padding: 0 5px;
+  font-size: 28px;
+  color: rgb(22.6653373214%, 32.1701561981%, 63.6091724826%);
+}
+.start .middle .caption {
+  padding-block: 5px;
+  color: hsl(40, 43.9024390244%, 103.9215686275%);
+  font-size: 45px;
+}
+.start .middle .sub-caption {
+  padding-block: 5px;
+  color: #b9dcfa;
+  font-size: 14px;
 }
 
 @media screen and (max-width: 1200px) {

@@ -85,6 +85,11 @@
                     border: none;
                     outline: none;
                     transition: 0.35s ease;
+                    a{
+                        padding: 10px;
+                        color: $color-accent-dark;
+                        transition: 0.5s ease;
+                    }
                     i{
                         opacity: 0;
                         color: $color-accent-dark;
@@ -92,11 +97,11 @@
                     }
                     &::before{
                         content: " ";
-                        width: 210px;
+                        width: 230px;
                         height: 45px;
                         position: absolute;
                         top: 0px;
-                        left: -215px;
+                        left: -230px;
                         background: $color-accent;
                         border-radius: $radius-3xl;
                         transition: 0.7s ease;
@@ -117,6 +122,9 @@
             .target-btn:hover i{
                 color: $color-secondary-lightest;
                 opacity: 1;
+            }
+            .target-btn:hover a{
+                 color: $color-secondary-lightest;
             }
         }
         .workplace-overview{
@@ -424,7 +432,32 @@
         }
     }
 }
-
+// ============================================/ dashbord-page
+.start{
+    padding-top: 20px;
+    .middle{
+        .sub-title{
+            padding-block: 5px;
+            color: $color-primary-lightest;
+            font-size: $font-lg;
+            i{
+                padding: 0 5px;
+                font-size: $font-3xl;
+                color: $color-primary-lightest;
+            }
+        }
+        .caption{
+            padding-block: 5px;
+            color: $color-secondary-lightest;
+            font-size: $h1-lg;
+        }
+        .sub-caption{
+            padding-block: 5px;
+            color: $color-glass-300;
+            font-size: $font-md;
+        }
+    }
+}
 
 // ========================================| Main Responsive |========================================
 
